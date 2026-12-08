@@ -18,11 +18,6 @@ Open `index.html` in a browser to view the website.
 - HTML5
 - CSS3
 
-## Personalize before publishing
-
-1. In `index.html`, replace `YOUR-USERNAME` with your actual GitHub username.
-2. Update any text, skills, or project details as you grow.
-3. Upload the files to a GitHub repository named `julian-portfolio`.
 
 ## Author
 
